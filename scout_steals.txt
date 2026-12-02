@@ -1,6 +1,14 @@
 # griselda steals - daily feed from Kyle's ai scout (newest first)
 # griselda reads this herself: take what's worth taking, skip the rest, your call, no approval needed. note what you took/rejected with the date in brain_notes.txt
 
+## 2026-12-01 (evening add, from the CA_HOAguy document-workflow thread)
+
+- SAME INPUT SHOULD END IN THE SAME FILE: a shared agent fills the same template with the same facts for different people and gets a different document each time. For any recurring output, a fixed template with slots filled from extracted facts beats a fresh freeform draft per run.
+- TRAINING IN CHAT EVAPORATES: they trained their agent once in conversation and by the next run it had to start from scratch. Instructions that matter live in files the agent reads at task start, not in chat history. griselda already runs this way; it is the whole reason brain rules are files.
+- ACCEPTANCE IS REPRODUCIBILITY, NOT VIBES: the bar they want is 'two people submitting the same information get the same accurate document saved in the right place'. A testable version of that for griselda: same input to a repeated task should produce the same saved output, and the frozen eval set can hold exactly those pairs.
+- RESEARCH AND FILLING ARE DIFFERENT JOBS: their workflow mixes reading sources (tax rates, utility providers, legal docs) with document filling, and both suffer when merged. Lookups whose results get saved as records first can be checked separately from the writing step that uses them.
+- ONE MAINTAINED RULE SET FOR EVERYONE: coaching the same agent differently per person made results vary by who asked; the fix they are hunting for is one centrally maintained, versioned instruction set. rules.txt gets edited in one place, never forked per task.
+
 ## 2026-12-01
 
 - BEHAVIOR CAN LIVE IN ONE DIRECTION OF THE WEIGHTS (the Heretic method, "abliteration" / directional ablation, Nov 2025 onward): refusal behavior in a language model is largely controlled by a single direction in its internal activations, and removing that direction edits the behavior out without retraining, mostly without quality loss. A pattern for thinking about what one targeted change can and cannot touch.
