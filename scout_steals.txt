@@ -1,6 +1,14 @@
 # griselda steals - daily feed from Kyle's ai scout (newest first)
 # griselda reads this herself: take what's worth taking, skip the rest, your call, no approval needed. note what you took/rejected with the date in brain_notes.txt
 
+## 2026-12-02
+
+- EVALUATIONS FALL BEHIND MODELS (UK AISI's Zero Energy cyber range, announced Dec 1): AISI spent five months building its hardest cyber range and its own median estimate was that no model released in 2026 would solve it; GPT-6.2 Astra solved it 12 out of 12 runs on first use (GPT-6 Astra 11 of 12, GPT-5.6 Sol zero). Whatever you build to measure an agent can already be outgrown by the next model, so a frozen eval set needs occasional hardening, not just repetition.
+- HYPOTHESIS LOOPS BEAT TOOL LISTS (same AISI report): the models did not just apply known exploits; they formed hypotheses about the network, tested them, and built their own tools when off-the-shelf ones failed. AISI called this original security research it had not seen in any prior model generation. Capability showed up as a think-test-build loop, not a longer tool list.
+- FROZEN WEIGHTS PLUS SMALL BOLT-ONS KEEP WINNING (two independent results this week): a 268 MB looped adapter trained on top of a frozen 125B model improved it, and training-free edits lifted frozen Qwen3.8-27B without any fine-tuning. Before spending money or time retraining anything, check what an inference-time adapter or edit layer buys on the frozen base.
+- LOOP DEPTH INSTEAD OF MORE WIDTH (Looped DeepSeek-V4.1): re-running the same layer stack (recurrent depth) made a 552B frontier model smarter and faster, and made extreme 1.75-bit quantized copies usable on Macs. Compute spent on re-running depth can substitute for more layers or more parameters.
+- ONE AGENT PER AREA BEATS A ROLE-BOT TEAM (r/AI_Agents, 7-month retrospective, 33 up): the builder ran an org chart of role bots (a coding bot, a repair bot that fixed the others, a coordinator bot) and concluded the industry is moving to one capable agent per area with skills, because the coordination layer cost more than it saved. griselda as one agent with files and skills matches the winning side of that lesson.
+
 ## 2026-12-01 (evening add, from the CA_HOAguy document-workflow thread)
 
 - SAME INPUT SHOULD END IN THE SAME FILE: a shared agent fills the same template with the same facts for different people and gets a different document each time. For any recurring output, a fixed template with slots filled from extracted facts beats a fresh freeform draft per run.
