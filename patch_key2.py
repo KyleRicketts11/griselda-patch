@@ -1,1 +1,70 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMw0KIiIicGF0Y2hfa2V5Mi5weSAtLSBtYWtlIHJ1bl91bmlmaWVkLnB5IGxvYWQgdGhlIEdlbWluaSBrZXkgZnJvbSBnZW1pbmkua2V5Lg0KDQpLbHlsZSdzIGtleSBsaXZlcyBpbiB+L2dyaXNlbGRhLWJyYWluL2dlbWluaS5rZXksIGJ1dCBydW5fdW5pZmllZC5weSBvbmx5DQpzdGFydHMgdGhlIGNyYXdsIGxvb3Agd2hlbiB0aGUgR0VNSU5JX0FQSV9LRVkgZW52aXJvbm1lbnQgdmFyaWFibGUgaXMgc2V0LA0KYW5kIHRoYXQgdmFyaWFibGUgZGllcyBvbiBldmVyeSBUZXJtdXggcmVzdGFydC4gVGhpcyBwYXRjaCBpbnNlcnRzIGEgc21hbGwNCmxvYWRlciByaWdodCBhZnRlciB0aGUgZmlyc3QgdG9wLWxldmVsIGBpbXBvcnQgb3NgLCBzbyB0aGUgZW52IHZhciBpcyBmaWxsZWQNCmZyb20gdGhlIGtleSBmaWxlIGJlZm9yZSBhbnl0aGluZyBjaGVja3MgZm9yIGl0LiBUaGUgc3Bhd25lZCBhZ2VudC5weSBhbmQNCmxhdW5jaF9kYXNoYm9hcmQucHkgaW5oZXJpdCB0aGUgZW52IHZhciwgc28gYm90aCBnZXQgaXQuIEJhY2t1cHMgcnVuX3VuaWZpZWQucHkgdG8NCnJ1bl91bmlmaWVkLnB5LmJha19rZXkgZmlyc3QsIGNvbXBpbGVzIHRoZSBwYXRjaGVkIGZpbGUsIHJlc3RvcmVzIG9uIGVycm9yLg0KVGhlIGtleSBpcyBuZXZlciBwcmludGVkLCBieSBpdCBvciBieSB0aGlzIHNjcmlwdC4gSWRlbXBvdGVudC4NCiIiIg0KaW1wb3J0IG9zDQppbXBvcnQgc2h1dGlsDQppbXBvcnQgc3lzDQoNClRBUkdFVCA9ICJydW5fdW5pZmllZC5weSINCkJBQ0tVUCA9ICJydW5fdW5pZmllZC5weS5iYWtfa2V5IiD#Ç#CkJMT0NLID0gKA0KICAgICdpZiBub3Qgb3MuZW52aXJvbi5nZXQoIkdFTUlOSV9BUElfS0VZIik6XG4nDQogICAgJyAgICBfa2YgPSBvcy5wYXRoLmpvaW4ob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpLCAiZ2VtaW5pLmtleSIpXG4nDQogICAgJyAgICBpZiBvcy5wYXRoLmV4aXN0cyhfa2YpOlxuJw0KICAgICcgICAgICAgIG9zLmVudmlyb25bIkdFTUlOSV9BUElfS0VZIl0gPSBvcGVuKF9rZiwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpLnN0cmlwKClcbicNCiAgICAnICAgICAgICBwcmludCgiW3VuaWZpZWRdIEdFTUlOSV9BUElfS0VZIGxvYWRlZCBmcm9tIGdlbWluaS5rZXkiKVxuJw0KKQ0KDQoNCmRlZiBtYWluKCk6DQogICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKFRBUkdFVCk6DQogICAgICAgIHByaW50KCJwYXRjaF9rZXkyOiBubyIsIFRBUkdFVCwgImhlcmUsIHN0b3AiKQ0KICAgICAgICByZXR1cm4gMQ0KICAgIHNyYyA9IG9wZW4oVEFSR0VULCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkNCiAgICBpZiAiZ2VtaW5pLmtleSIgaW4gc3JjOg0KICAgICAgICBwcmludCgicGF0Y2hfa2V5MjogYWxyZWFkeSBwYXRjaGVkLCBub3RoaW5nIHRvIGRvIikNCiAgICAgICAgcmV0dXJuIDANCiAgICBsaW5lcyA9IHNyYy5zcGxpdGxpbmVzKGtlZXBlbmRzPVRydWUpDQogICAgYXQgPSBOb25lDQogICAgZm9yIGksIGwgaW4gZW51bWVyYXRlKGxpbmVzKToNCiAgICAgICAgaWYgbC5yc3RyaXAoIlxuIikgPT0gImltcG9ydCBvcyI6DQogICAgICAgICAgICBhdCA9IGkNCiAgICAgICAgICAgIGJyZWFrDQogICAgaWYgYXQgaXMgTm9uZToNCiAgICAgICAgcHJpbnQoInBhdGNoX2tleTI6IG5vIHRvcC1sZXZlbCAnaW1wb3J0IG9zJyBmb3VuZCwgc3RvcCIpDQogICAgICAgIHJldHVybiAxDQogICAgc2h1dGlsLmNvcHkyKFRBUkdFVCwgQkFDS1VQKQ0KICAgIGxpbmVzLmluc2VydChhdCArIDEsICJcbiIgKyBCTE9DSykNCiAgICBuZXcgPSAiIi5qb2luKGxpbmVzKQ0KICAgIHRyeToNCiAgICAgICAgY29tcGlsZShuZXcsIFRBUkdFVCwgImV4ZWMiKQ0KICAgIGV4Y2VwdCBTeW50YXhFcnJvciBhcyBlOg0KICAgICAgICBzaHV0aWwuY29weTIoQkFDS1VQLCBUQVJHRVQpDQogICAgICAgIHByaW50KCJwYXRjaF9rZXkyOiBwYXRjaGVkIGZpbGUgZmFpbGVkIHRvIGNvbXBpbGUsIHJlc3RvcmVkIGJhY2t1cDoiLCBlKQ0KICAgICAgICByZXR1cm4gMQ0KICAgIG9wZW4oVEFSR0VULCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKG5ldykNCiAgICBpbXBvcnQgcHlfY29tcGlsZQ0KICAgIHRyeToNCiAgICAgICAgcHlfY29tcGlsZS5jb21waWxlKFRBUkdFVCwgZG9yYWlzZT1UcnVlKQ0KICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToNCiAgICAgICAgc2h1dGlsLmNvcHkyKEJBQ0tVUCwgVEFSR0VUKQ0KICAgICAgICBwcmludCgicGF0Y2hfa2V5MjogY29tcGlsZSBjaGVjayBmYWlsZWQsIHJlc3RvcmVkIGJhY2t1cDoiLCBlKQ0KICAgICAgICByZXR1cm4gMQ0KICAgIHByaW50KCJwYXRjaF9rZXkyOiBPSyAtLSBydW5fdW5pZmllZC5weSBub3cgbG9hZHMgZ2VtaW5pLmtleSBhdXRvbWF0aWNhbGx5IikNCiAgICBwcmludCgicGF0Y2hfa2V5MjogYmFja3VwIHNhdmVkIGFzIiwgQkFDS1VQKQ0KICAgIHJldHVybiAwDQoNCg0KaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoNCiAgICBzeXMuZXhpdChtYWluKCkpDQo=
+#!/usr/bin/env python3
+"""patch_key2.py -- make run_unified.py load the Gemini key from gemini.key.
+
+Kyle's key lives in ~/griselda-brain/gemini.key, but run_unified.py only
+starts the crawl loop when the GEMINI_API_KEY environment variable is set,
+and that variable dies on every Termux restart. This patch inserts a small
+loader right after the first top-level `import os`, so the env var is filled
+from the key file before anything checks for it. The spawned agent.py and
+launch_dashboard.py inherit the env var, so both get it. Backs up
+run_unified.py to run_unified.py.bak_key first, compiles the patched file,
+restores on error. The key is never printed, by it or by this script.
+Idempotent: running it twice changes nothing the second time.
+"""
+import os
+import shutil
+import sys
+
+TARGET = "run_unified.py"
+BACKUP = "run_unified.py.bak_key"
+
+BLOCK = (
+    'if not os.environ.get("GEMINI_API_KEY"):\n'
+    '    _kf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gemini.key")\n'
+    '    if os.path.exists(_kf):\n'
+    '        os.environ["GEMINI_API_KEY"] = open(_kf, encoding="utf-8").read().strip()\n'
+    '        print("[unified] GEMINI_API_KEY loaded from gemini.key")\n'
+)
+
+
+def main():
+    if not os.path.exists(TARGET):
+        print("patch_key2: no", TARGET, "here, stop")
+        return 1
+    src = open(TARGET, encoding="utf-8").read()
+    if 'os.environ["GEMINI_API_KEY"] = open(_kf' in src:
+        print("patch_key2: already patched, nothing to do")
+        return 0
+    lines = src.splitlines(keepends=True)
+    at = None
+    for i, l in enumerate(lines):
+        if l.rstrip("\n") == "import os":
+            at = i
+            break
+    if at is None:
+        print("patch_key2: no top-level 'import os' found, stop")
+        return 1
+    shutil.copy2(TARGET, BACKUP)
+    lines.insert(at + 1, "\n" + BLOCK)
+    new = "".join(lines)
+    try:
+        compile(new, TARGET, "exec")
+    except SyntaxError as e:
+        shutil.copy2(BACKUP, TARGET)
+        print("patch_key2: patched file failed to compile, restored backup:", e)
+        return 1
+    open(TARGET, "w", encoding="utf-8").write(new)
+    import py_compile
+    try:
+        py_compile.compile(TARGET, doraise=True)
+    except Exception as e:
+        shutil.copy2(BACKUP, TARGET)
+        print("patch_key2: compile check failed, restored backup:", e)
+        return 1
+    print("patch_key2: OK -- run_unified.py now loads gemini.key automatically")
+    print("patch_key2: backup saved as", BACKUP)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
