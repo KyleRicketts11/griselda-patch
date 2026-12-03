@@ -5,7 +5,8 @@ The google-genai toolkit can't be installed on this phone (cryptography needs
 a rust build android blocks), so chat_think_act's model call is rewired to a
 plain REST request with urllib, the same way check_key.py works. Also drops
 the GENAI_AVAILABLE gate inside chat_think_act, since the SDK is never coming.
-Backup: launch_dashboard.py.bak_rest
+The key rides in the x-goog-api-key header, never in the URL, and is never
+printed. Backup: launch_dashboard.py.bak_rest
 """
 import os, py_compile, shutil, sys
 
@@ -50,13 +51,15 @@ REST_FUNC = '''def _gemini_rest(api_key, model, system_text, turns):
             continue
         tried.append(m)
         url = ("https://generativelanguage.googleapis.com/v1beta/models/"
-               + m + ":generateContent?key=" + api_key)
+               + m + ":generateContent")
         payload = _json.dumps({
             "contents": turns,
             "systemInstruction": {"parts": [{"text": system_text}]},
         }).encode("utf-8")
-        req = _ur.Request(url, data=payload,
-                          headers={"Content-Type": "application/json"})
+        req = _ur.Request(url, data=payload, headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": api_key,
+        })
         try:
             resp = _ur.urlopen(req, timeout=90)
             data = _json.loads(resp.read().decode("utf-8"))
