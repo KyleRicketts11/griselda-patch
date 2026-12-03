@@ -1,8 +1,8 @@
 import json, os, time, urllib.request, urllib.error
 
-# Model config: change here only. gemini-3.6-flash tested alive on this key;
-# gemini-3.8-flash timed out on it once, gemini-3.5-flash still works.
-MODEL = "gemini-3.6-flash"
+# Model config: change here only. If 3.8-flash ever times out on your key,
+# fall back to gemini-3.6-flash (tested alive) with the same code.
+MODEL = "gemini-3.8-flash"
 API_URL = ("https://generativelanguage.googleapis.com/v1beta/models/"
            + MODEL + ":generateContent")
 
@@ -52,7 +52,7 @@ def gemini_chat(prompt, system_text=None, timeout=30, retries=2):
         if out:
             return out
         block = data.get("promptFeedback", {}).get("blockReason")
- if block:
+        if block:
             print("gemini_chat: blocked, reason:", block)
         else:
             print("gemini_chat: reply came back empty")
