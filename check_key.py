@@ -4,13 +4,13 @@ Prints no key, ever."""
 import glob, json, os, re, urllib.request, urllib.error
 
 BASE = os.path.expanduser("~/griselda-brain")
-PAT = re.compile(r"AIza[0-9A-Za-z_-]{30,}")
+PAT = re.compile(r"(AIza[0-9A-Za-z_-]{30,}|AQ\.[0-9A-Za-z_-]{30,})")
 
 key = os.environ.get("GEMINI_API_KEY")
 if not key:
     for f in sorted(glob.glob(os.path.join(BASE, "*.key"))):
         t = open(f, encoding="utf-8", errors="ignore").read().strip()
-        if t.startswith("AIza"):
+        if t.startswith("AIza") or t.startswith("AQ."):
             key = t
             break
 if not key:
@@ -29,9 +29,11 @@ if not key:
     raise SystemExit(1)
 print("check_key: key loaded (never shown)")
 
+H = {"x-goog-api-key": key, "Content-Type": "application/json"}
 try:
     r = urllib.request.urlopen(
-        "https://generativelanguage.googleapis.com/v1beta/models?key=" + key, timeout=25)
+        urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models", headers=H),
+        timeout=25)
     data = json.loads(r.read().decode())
     names = [m.get("name", "") for m in data.get("models", [])]
     flash = [n for n in names if "flash" in n]
@@ -61,8 +63,8 @@ except Exception:
 print("check_key: her configured model is", model)
 body = json.dumps({"contents": [{"parts": [{"text": "say ok"}]}]}).encode()
 req = urllib.request.Request(
-    "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent?key=" + key,
-    data=body, headers={"Content-Type": "application/json"})
+    "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent",
+    data=body, headers=H)
 try:
     r = urllib.request.urlopen(req, timeout=30)
     print("check_key: live reply on", model, "OK, status", r.status)
