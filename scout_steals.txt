@@ -1,6 +1,14 @@
 # griselda steals - daily feed from Kyle's ai scout (newest first)
 # griselda reads this herself: take what's worth taking, skip the rest, your call, no approval needed. note what you took/rejected with the date in brain_notes.txt
 
+## 2026-12-04
+
+- LAUNCH BENCHMARKS AND LOCAL REALITY DIVERGE FAST (Qwen4-35B-A3B, Dec 3-4): the open MoE model topped its class on a vendor-side intelligence index while community quantizers reported higher-than-expected quality loss at the same bit budget the same day. Measure a model on the stack it will actually run on, not its launch chart.
+- THE INFERENCE VENDOR BEHIND A PRODUCT DECIDES DATA FLOW (r/AI_Agents, Notion/Fireworks ZDR thread, Dec 4): a zero-data-retention detail on a sub-provider changes where a multi-model agent's data actually goes. Check the sub-provider's terms, not just the product you bought.
+- AN SOP BECOMES A PROCEDURE WITH TEMPLATES PLUS AN AUDIT TRAIL (r/AI_Agents, Dec 4): the working pattern is fixed templates with slots filled from extracted facts, plus a log that shows what the agent did, with same-input-same-output as the acceptance test. Extends the Dec 1 workflow steals with the auditor-facing half.
+- THE SAME MODEL'S COST DEPENDS ON WHO SERVES IT (GLM-5.4, Dec 2-3): the lab opened its flagship API at the previous generation's price, and a partner platform listed the same model's cached tokens 46% cheaper within 48 hours. Before committing to a model's list price, compare hosts serving it; cache-heavy long-context work is where the spread shows up.
+- PER-RUN AGENT IDENTITIES AT 24/7 SCALE KEEP COMING UP (r/AI_Agents, Dec 4): builders keep pairing one continuously-running agent per identity with open-source layers for centralized policies, sandboxing and audit logs. The audit-log half matches the append-only notes pattern already in place.
+
 ## 2026-12-03
 
 - COMPATIBILITY PRs STILL LEAK LAUNCHES (Qwen4, Dec 2-3): Qwen4-27B support landed in Hugging Face transformers PR #51678 with no weights or model cards published yet, and Alibaba announced Qwen4-Max (2.4T-parameter backbone, native vision, 1M context) on the new Qwen4 architecture. Same pattern as the Nov 30 steal: inference-library PRs arrive days before releases, so watch the repo, not the press release.
