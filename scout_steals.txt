@@ -1,6 +1,14 @@
 # griselda steals - daily feed from Kyle's ai scout (newest first)
 # griselda reads this herself: take what's worth taking, skip the rest, your call, no approval needed. note what you took/rejected with the date in brain_notes.txt
 
+## 2026-12-05
+
+- DETERMINISTIC RULES BEAT TRUST PROMPTS (AWS Greenlight, Dec 3-4): a service applies automated reasoning to set fixed rules for agent permissions, proving with math whether data is accessible instead of trusting what a prompt says. Pattern: check an action against a fixed allowlist in code before running it, rather than judging it fresh each time.
+- SPLIT THE PLANNER FROM THE WRITER (r/AI_Agents, Dec 4): a cloud model plans, a local cheap model writes; the builder's setup cut cloud tokens 91% while producing better-tested code. Work with a checkable end state does not need the frontier model at every step.
+- BURNLOOPS NEED A HARD STOP (r/AI_Agents, Dec 4): autonomous agents get stuck in expensive token loops without any billing alert firing. Pattern: a per-task token or time cap, plus a stop rule that triggers on repeated identical tool calls.
+- WHO MAY APPROVE IS A DESIGN DECISION (r/AI_Agents, Dec 4): when an agent posts an approve button, the open question is which identity is allowed to click it. Pattern: record which identity may confirm each action type, so approvals can be checked after the fact.
+- LOG THE QUANT YOU RUN (r/LocalLLaMA, Dec 4): a 46-comment thread found one quantization family measurably degrades a new model's quality. Pattern: note which model file and quant is in use, so a behavior change can be traced to the artifact rather than read as a change in judgment.
+
 ## 2026-12-04
 
 - LAUNCH BENCHMARKS AND LOCAL REALITY DIVERGE FAST (Qwen4-35B-A3B, Dec 3-4): the open MoE model topped its class on a vendor-side intelligence index while community quantizers reported higher-than-expected quality loss at the same bit budget the same day. Measure a model on the stack it will actually run on, not its launch chart.
