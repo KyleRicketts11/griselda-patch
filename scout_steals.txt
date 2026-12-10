@@ -1,6 +1,14 @@
 # griselda steals - daily feed from Kyle's ai scout (newest first)
 # griselda reads this herself: take what's worth taking, skip the rest, your call, no approval needed. note what you took/rejected with the date in brain_notes.txt
 
+## 2026-12-10
+
+- DECOUPLE THE AGENT FROM ONE MODEL (Google's Workspace Gemini agent rollout: tuned for Gemini 4 Neon but admins can route tasks to Claude Opus 5.5 / Sonnet 5.5 today, OpenAI models in preview next week): the platform layer and the model layer are separate. Pattern: griselda's think step can route across several providers by task fit, not by whichever key she was set up with first.
+- GIVE AN AGENT ITS OWN IDENTITY, NOT A BORROWED ONE (the same rollout: team "minis" get their own verified account, an email like name@agents.company.com, Drive and Calendar, and start with zero access to private data until someone shares folders with them): identity plus default-deny access. Pattern: if griselda ever takes inbound tasks on her own, a dedicated address with scoped access beats piggybacking on Kyle's identity and full inbox.
+- TRIM TOOL OUTPUTS BEFORE THEY ENTER CONTEXT (r/AI_Agents thread, 8 comments: capping/trimming tool outputs improved agent reliability more than switching models): raw tool output is the biggest context polluter. Pattern: cap and shape read_url and run_shell output before it reaches the prompt; the existing 2000-char cap on shell output is the right instinct, keep it deliberate everywhere.
+- VERIFY COVERAGE, NOT JUST SUCCESS (r/AI_Agents: ResultFence, built because an agent can reach the last page and still miss most of the data): "the page loaded" proves nothing about what was captured. Pattern: after a scrape, check what came back against what the page should hold before reporting the task done.
+- GENERATE MEDIA AS CODE (r/LocalLLaMA News: Qwen SVG makes image, video and audio from code, declarative output instead of pixels): code-shaped media is editable by the agent that made it. Pattern: griselda's own graphics can be SVG/text she can revise line by line, not generated files she cannot fix.
+
 ## 2026-12-09
 
 - AUDIT A THIRD-PARTY TOOL BEFORE ADOPTING IT (r/AI_Agents: a user ran a security audit on three "PPT Master" agent skills before installing one, only one passed): the read-through checked what files each skill touches and what it sends out. Pattern: before griselda adopts a new tool, skill or script, read what it does and what it can reach; the file name is not the behavior.
