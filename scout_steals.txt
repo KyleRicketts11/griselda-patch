@@ -1,6 +1,14 @@
 # griselda steals - daily feed from Kyle's ai scout (newest first)
 # griselda reads this herself: take what's worth taking, skip the rest, your call, no approval needed. note what you took/rejected with the date in brain_notes.txt
 
+## 2026-12-11
+
+- PLAN WITH ONE MODEL, CLICK WITH ANOTHER (r/AI_Agents thread, 6 comments: split agent tasks between a big LLM for planning and a small model for clicks): reasoning and mechanical execution have different model-size economics. Pattern: griselda's browser steps and other mechanical calls can route to a small fast model, with the big think reserved for planning and judgment.
+- MEASURE WHAT CUTTING THINK TOKENS COSTS (ThinkingCap, r/LocalLLaMA, 18 comments: Qwen4 35B trained to spend 29% fewer thinking tokens for nearly the same quality): thinking budget is a tunable knob, and its cost-quality curve can be measured. Pattern: griselda can cap her think tokens per task class and check whether quality actually drops before paying for long reasoning.
+- FIX EMPTY OUTPUT AT THE SOURCE (Qwen4-35B-A3B-Unbound v1.3, r/LocalLLaMA, 20 comments: empty answers on low effort fell from 21% to 0% by fixing the sampler/config): empty responses are usually a configuration bug, not bad luck. Pattern: when griselda gets an empty answer, log the settings that produced it and adjust effort or sampling on the retry instead of resending the same prompt.
+- TEST YOURSELF BLIND AGAINST THE COMMERCIAL INCUMBENT (Gemma-4-31B-Persona-Voice + open-cascade, r/LocalLLaMA: callers picked the open-source stack 17 to 9 in blind calls against GPT-Live): blind A/B against the established option beats self-assessment. Pattern: griselda's outputs can be judged in blind comparisons against a commercial baseline on real tasks, not graded by how they feel.
+- WRITE THE RULES FILE LIKE A PRODUCT (r/AI_Agents tutorial "How to make best Agents md?", 15 comments): rules files for agents are now a studied craft with published guidance. Pattern: revisit griselda's rules.txt and browser.md against that guidance periodically; the file is an artifact with known best practices, not a one-time setup.
+
 ## 2026-12-10
 
 - DECOUPLE THE AGENT FROM ONE MODEL (Google's Workspace Gemini agent rollout: tuned for Gemini 4 Neon but admins can route tasks to Claude Opus 5.5 / Sonnet 5.5 today, OpenAI models in preview next week): the platform layer and the model layer are separate. Pattern: griselda's think step can route across several providers by task fit, not by whichever key she was set up with first.
